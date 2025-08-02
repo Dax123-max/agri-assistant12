@@ -1,0 +1,8 @@
+{
+  "name": "Agri-Assistant: Your Smart Farming Companion",
+  "description": "An innovative application for farmers and agriculture students, providing AI-powered tools for crop disease diagnosis, crop planning, market analysis, and the latest agricultural news. Revolutionize your farming practices with data-driven insights.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
